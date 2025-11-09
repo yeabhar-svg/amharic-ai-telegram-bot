@@ -1,1 +1,1 @@
-# amharic-ai-telegram-bot
+# Amharic AI bot project
